@@ -15,6 +15,10 @@ Resolvi, versionar a pasta da database tbm, para o pessoal que subir diretamente
 
 ![Lista de pessoas](http://i.imgur.com/T4qysyr.png)
 
+**Laravel endpoints**
+
+![Laravel endpoints](http://i.imgur.com/1k78SYa.png)
+
 
 Necessário:
 - docker
